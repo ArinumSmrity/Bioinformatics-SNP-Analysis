@@ -1,4 +1,0 @@
-"0","#MAF plot"
-"0","plot(maf_values, ylim=c(0,0.6), pch=16, col=""blue"","
-"0","     main=""Minor Allele Frequency (MAF)"","
-"0","     xlab=""SNP Index"", ylab=""MAF"")"

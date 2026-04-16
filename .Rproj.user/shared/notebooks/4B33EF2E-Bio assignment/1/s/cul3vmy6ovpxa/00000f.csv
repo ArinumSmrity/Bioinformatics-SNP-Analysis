@@ -1,7 +1,0 @@
-"0","#geno_mk <- geno_mk[phwe>=0.05]"
-"0","raw_num <- as(GIMAP5$snp.data, ""numeric"")"
-"0","AA <- colSums(raw_num == 0, na.rm = TRUE)"
-"0","AB <- colSums(raw_num == 1, na.rm = TRUE)"
-"0","BB <- colSums(raw_num == 2, na.rm = TRUE)"
-"0","geno_counts <- cbind(AA, AB, BB)"
-"0",""

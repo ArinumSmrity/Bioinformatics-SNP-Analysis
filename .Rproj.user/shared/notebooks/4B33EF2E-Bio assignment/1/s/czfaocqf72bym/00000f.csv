@@ -1,5 +1,0 @@
-"0","# Thresholds for Removal"
-"0","maf_cutoff  <- 0.05"
-"0","hwe_cutoff  <- 0.05"
-"0","pic_cutoff  <- 0.05"
-"0","HET_cutoff  <- 0.05"

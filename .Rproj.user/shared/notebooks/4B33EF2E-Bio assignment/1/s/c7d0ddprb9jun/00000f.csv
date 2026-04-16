@@ -1,3 +1,0 @@
-"0","# convert genoty[e for allele calculation"
-"0","geno_char <- as(geno_clean, ""character"")"
-"0","geno_mk <- makeGenotypes(geno_char)"

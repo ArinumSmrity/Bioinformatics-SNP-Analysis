@@ -1,4 +1,0 @@
-"0","# Het plot"
-"0","plot(HET, ylim=c(0,1), pch=16, col=""darkgreen"","
-"0","     main=""Heterozygosity (HET)"","
-"0","     xlab=""SNP Index"", ylab=""HET"")"

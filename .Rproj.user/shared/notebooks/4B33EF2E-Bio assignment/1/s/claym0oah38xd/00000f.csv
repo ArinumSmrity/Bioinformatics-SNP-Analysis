@@ -1,4 +1,0 @@
-"0","# pic plot"
-"0","plot(PIC_values, ylim=c(0,0.5), pch=16, col=""orange"","
-"0","     main=""PIC Values"","
-"0","     xlab=""SNP Index"", ylab=""PIC"")"

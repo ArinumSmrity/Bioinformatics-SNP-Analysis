@@ -1,7 +1,0 @@
-"0",""
-"0","#Ldheat map D'"
-"0","LDheatmap(GIMAP5$snp.data, "
-"0","          genetic.distances = GIMAP5$snp.support$Position, "
-"0","          LDmeasure = ""r"", "
-"0","          title = ""Pairwise LD (r^2) Heatmap"","
-"0","          add.map = TRUE, text=TRUE)"
