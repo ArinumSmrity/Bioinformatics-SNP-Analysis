@@ -1,0 +1,4 @@
+"0","# Safely remove redundant SNPs"
+"0","redundant_snps <- c(""SNP6"")"
+"0","SNPs_final <- SNPs_after_QC[, !(colnames(SNPs_after_QC) %in% redundant_snps)]"
+"0",""

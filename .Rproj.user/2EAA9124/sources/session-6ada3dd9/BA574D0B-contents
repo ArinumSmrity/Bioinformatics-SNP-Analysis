@@ -1,0 +1,67 @@
+GHRH = read.table("GHRH.txt")
+
+library(genetics)
+library(LDheatmap)
+library(HardyWeinberg)
+# dev.off()
+# par(mar = c(2, 2, 2, 2)) # Sets all margins to 2
+
+GHRH <- makeGenotypes(GHRH)
+
+# MAF
+af <- c()
+for (i in 1:ncol(GHRH)){
+  af[i] <- summary(GHRH[,i])$allele.freq[1,2]
+}
+
+af
+plot(af, ylim = c(0,1))
+abline(h=0.05,col='red')
+
+# HET
+HET <- c()
+for (i in 1:ncol(GHRH)){
+  HET[i] <- summary(GHRH[,i])$Hu
+}
+
+HET
+plot(HET, ylim = c(0,1))
+abline(h=0.05,col='red')
+
+# REMove
+GHRH <- GHRH[HET>=0.05]
+GHRH
+
+# LD
+LDheatmap(GHRH, text = TRUE)
+ldt <- LD(GHRH)
+ldt$`R^2`
+
+
+# Hardy-Weignbarg equilibrium (HWE)
+
+phwe <- c()
+for (i in 1:ncol(GHRH)){
+  phwe[i] <- HWE.test(GHRH[,i])$test$p.value
+}
+
+phwe
+plot(phwe,pch=16, type = 'p', ylim = c(0,1))
+abline(h=0.05,col='red')
+
+######
+p<-seq(0,1,0.01)
+plot(p, (1-p)^2, ylab = "genotype frequency", 
+     main="Under HWE",type="l", col="blue")
+lines(p, 2*p*(1-p), col="green")
+lines(p, p^2, col="grey")
+legend(0.5,0.95,"genotype = 0",lty = 1, col ="blue", bty="n")
+legend(0.5,0.85,"genotype = 1",lty = 1, col ="green", bty = "n")
+legend(0.5,0.75,"genotype = 2",lty = 1, col ="grey", bty = "n")
+abline(v = 0.5, lty=2)
+
+
+
+
+
+

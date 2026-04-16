@@ -1,0 +1,8 @@
+"0","hwe_p_df <- as.data.frame(hwe_p_list)"
+"0",""
+"0","keep_indices <- which(maf_values >= maf_cutoff & "
+"0","                        HET >= HET_cutoff &"
+"0","                        PIC_values >= pic_cutoff & "
+"0","                        hwe_p_df$`Chi-sq` >= hwe_cutoff)"
+"0",""
+"0","SNPs_after_QC <- geno_mk[, keep_indices]"

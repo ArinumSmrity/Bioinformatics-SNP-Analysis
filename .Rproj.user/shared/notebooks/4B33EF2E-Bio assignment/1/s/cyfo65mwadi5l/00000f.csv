@@ -1,0 +1,8 @@
+"0","#pic plot"
+"0","plot(phwe, "
+"0","     pch = 16, "
+"0","     type = ""p"", "
+"0","     ylim = c(0, 1),"
+"0","     xlab = ""SNP Index"","
+"0","     ylab = ""HWE p-value"","
+"0","     main = ""Hardy-Weinberg Equilibrium Test"")"

@@ -1,0 +1,5 @@
+"0","# Ld"
+"0","ld_results <- LD(geno_mk)"
+"0","r2_matrix <- ld_results$`R^2`"
+"0","Dprime_matrix <- ld_results$D"
+"0",""
